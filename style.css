@@ -1,0 +1,17 @@
+    body {
+      background-color: black;
+      background-image: linear-gradient(to bottom, white, blue);
+      background-repeat: no-repeat;
+      background-position: top center;
+    }
+ 
+    .header-part{
+      background-image: linear-gradient(to right, cyan, coral);border-radius: 16px;
+      text-align: center;
+    }
+ 
+    .about {
+      background-color: midnightblue;
+      border-radius: 12px;
+      color: white;
+    }
